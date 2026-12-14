@@ -9,6 +9,10 @@ A customer chatbot that answers **only from a business's own FAQ**. When it does
 
 It comes set up as **Toledo Bike Repair** (a made-up bike shop in Toledo City, Cebu, with 25 FAQs on prices, hours, booking and warranty). Any business can make it their own on the staff page's **Bot setup** tab: name, greeting, FAQs and extra instructions, no code needed.
 
+### ▶ [Try the live demo](https://faq-bot-rho.vercel.app) (no install, no account)
+
+Staff page: [faq-bot-rho.vercel.app/admin](https://faq-bot-rho.vercel.app/admin), password `toledo-demo`.
+
 | Customer chat | Staff page |
 |---|---|
 | ![Chat: answers and a handoff](docs/images/chat.png) | ![Staff page with an open question](docs/images/admin.png) |
@@ -17,15 +21,19 @@ It comes set up as **Toledo Bike Repair** (a made-up bike shop in Toledo City, C
 
 ## Try it
 
+**About the live demo:** it runs in free mock mode (keyword matching). Click "use your own AI key" at the bottom of the chat to try the real AI with your own [OpenRouter key](https://openrouter.ai/keys): it stays in your browser tab and is billed to you. On the demo's staff page, customer emails are hidden, questions are deleted after 7 days, and Bot setup changes are kept only in your own browser.
+
+
 | Level | Time | Accounts needed | What you get |
 |---|---|---|---|
-| **1. Run it on your PC** | 3 min | None | Chat + staff page on `localhost`, mock AI, temporary database |
-| **2. Run the tests** | 1 min | None | 81 automated tests + the 30-question eval in mock mode |
-| **3. Full setup** | ~10 min | Your OpenRouter key + a free Supabase project | Real AI answers, handoffs saved in Postgres |
+| **1. Live demo** | 1 min | None | [Open it in your browser](https://faq-bot-rho.vercel.app): free mock AI, or paste your own OpenRouter key for the real AI |
+| **2. Run it on your PC** | 3 min | None | Chat + staff page on `localhost`, mock AI, temporary database |
+| **3. Run the tests** | 1 min | None | 81 automated tests + the 30-question eval in mock mode |
+| **4. Full setup** | ~10 min | Your OpenRouter key + a free Supabase project | Real AI answers, handoffs saved in Postgres |
 
 The tests, the mock eval and a production build **run automatically on GitHub's servers** on every push (see the Tests badge above).
 
-### Level 1: Run it on your PC (no accounts)
+### Level 2: Run it on your PC (no accounts)
 
 Needs [Node.js 20.9+](https://nodejs.org) (24 recommended) and [Git](https://git-scm.com).
 
@@ -40,7 +48,7 @@ cd faq-bot
 
 Without an API key the bot uses **mock mode** (simple keyword matching against the FAQ). Without `DATABASE_URL` it uses a **temporary in-memory Postgres** (PGlite) that resets when you close the window.
 
-### Level 2: Run the tests
+### Level 3: Run the tests
 
 Double-click **`run-tests.bat`**, or:
 
@@ -50,7 +58,7 @@ npm test
 npm run eval -- --mock
 ```
 
-### Level 3: Full setup (real AI + Supabase)
+### Level 4: Full setup (real AI + Supabase)
 
 1. **OpenRouter key:** create one at [openrouter.ai/keys](https://openrouter.ai/keys).
 2. **Supabase (free):** create a project, then **Connect → Transaction pooler** and copy the connection string. (The pooler works on IPv4 networks. The direct connection is IPv6 only.)
