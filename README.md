@@ -76,7 +76,6 @@ npm run eval -- --mock
 | `3-start.bat` | Starts the app (keep the window open) |
 | `run-tests.bat` | Type check + all tests + mock eval |
 | `run-eval.bat` | Eval with the real AI, prompt v1 vs v2 → `eval/RESULTS.md` |
-| `save-progress.bat` | `git add` + `git commit` with a message |
 
 ---
 

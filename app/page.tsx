@@ -171,7 +171,13 @@ export default function ChatPage() {
 function HandoffBubble({ msg, onSave }: { msg: Extract<Msg, { from: 'handoff' }>; onSave: (email: string) => void }) {
   const [email, setEmail] = useState('');
   if (msg.savedEmail) {
-    return <div className="bubble bot">✅ Thanks! Our team will email you at <b>{msg.savedEmail}</b> within 1 business day.</div>;
+    // Keep the bot's question visible, so the chat still reads naturally afterwards.
+    return (
+      <>
+        <div className="bubble bot">{msg.text}</div>
+        <div className="bubble bot">✅ Thanks! Our team will email you at <b>{msg.savedEmail}</b> within 1 business day.</div>
+      </>
+    );
   }
   return (
     <div className="bubble bot handoff">
