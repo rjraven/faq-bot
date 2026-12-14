@@ -1,0 +1,35 @@
+{
+  "name": "faq-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FAQ chatbot for a bike repair shop that answers only from its FAQ and hands off to a human when it can't.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:setup": "tsx scripts/setup-db.ts",
+    "eval": "tsx eval/run-eval.ts",
+    "check-secrets": "node scripts/check-secrets.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@next/env": "^16.5.1",
+    "next": "16.5.1",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

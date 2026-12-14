@@ -1,0 +1,33 @@
+{
+  "business": "Toledo Bike Repair",
+  "note": "Fictional business for a portfolio demo. Prices are made up.",
+  "greeting": "Hi! 👋 I'm the Toledo Bike Repair assistant. Ask me about prices, opening hours, booking or warranty.",
+  "suggestions": ["What time are you open?", "How much is a tune-up?", "Do you have a student discount?", "Can you fix my motorcycle?"],
+  "faqs": [
+    {"id": "hours", "q": "What are your opening hours?", "a": "We're open Monday to Saturday, 8:00 AM to 6:00 PM. We're closed on Sundays and public holidays.", "tags": ["open", "hours", "time", "close", "sunday", "schedule"]},
+    {"id": "location", "q": "Where is your shop?", "a": "We're at 123 Rizal Street, Poblacion, Toledo City, Cebu, near the public market.", "tags": ["where", "address", "location", "find", "map"]},
+    {"id": "contact", "q": "How can I contact you?", "a": "Call or text 0917-555-0142, or message our Facebook page \"Toledo Bike Repair\".", "tags": ["contact", "phone", "call", "number", "facebook", "message"]},
+    {"id": "booking", "q": "How do I book a repair?", "a": "Message our Facebook page or call 0917-555-0142 with your bike type and the problem. Walk-ins are welcome, but booked repairs get priority.", "tags": ["book", "booking", "appointment", "reserve", "schedule", "walk-in"]},
+    {"id": "tuneup", "q": "How much is a basic tune-up?", "a": "A basic tune-up is ₱350. It includes brake and gear adjustment, chain cleaning and lube, and tire pressure check.", "tags": ["tune-up", "tuneup", "tune", "service", "basic", "price", "cost"]},
+    {"id": "overhaul", "q": "How much is a full overhaul?", "a": "A full overhaul is ₱1,200 for labor. Replacement parts are charged separately, and we'll quote them before we start.", "tags": ["overhaul", "full", "complete", "service", "price"]},
+    {"id": "flat", "q": "How much to fix a flat tire?", "a": "Patching a flat is ₱80. Replacing the inner tube is ₱150 labor plus the tube, which costs ₱180 to ₱350 depending on size.", "tags": ["flat", "tire", "tyre", "puncture", "tube", "patch"]},
+    {"id": "brakes", "q": "How much is a brake adjustment?", "a": "Brake adjustment is ₱120 per wheel. Bleeding hydraulic brakes is ₱300 per brake.", "tags": ["brake", "brakes", "hydraulic", "bleed", "stop"]},
+    {"id": "gears", "q": "Can you fix my gears?", "a": "Yes. Gear and derailleur tuning is ₱200.", "tags": ["gear", "gears", "derailleur", "shifting", "shift", "skip"]},
+    {"id": "truing", "q": "Do you true wheels?", "a": "Yes. Wheel truing is ₱250 per wheel.", "tags": ["wheel", "true", "truing", "wobble", "bent", "rim"]},
+    {"id": "chain", "q": "How much to replace a chain?", "a": "Chain replacement labor is ₱100. Chains start at ₱450.", "tags": ["chain", "replace", "rust", "snap"]},
+    {"id": "turnaround", "q": "How long does a repair take?", "a": "Tune-ups dropped off before 12:00 noon are usually ready the same day. Overhauls take 2 to 3 days.", "tags": ["long", "time", "ready", "same day", "days", "wait"]},
+    {"id": "warranty_labor", "q": "Do you have a warranty on repairs?", "a": "Yes. All our labor has a 30-day warranty. If the same problem comes back within 30 days, we fix it for free.", "tags": ["warranty", "guarantee", "labor", "comes back", "again"]},
+    {"id": "warranty_parts", "q": "Is there a warranty on parts?", "a": "Parts we sell carry the manufacturer's warranty, usually 6 months to 1 year. We'll help you file the claim.", "tags": ["parts", "warranty", "manufacturer", "defect"]},
+    {"id": "payment", "q": "What payment methods do you accept?", "a": "We accept cash, GCash and Maya. We don't accept credit cards yet.", "tags": ["pay", "payment", "gcash", "maya", "cash", "card", "credit"]},
+    {"id": "ebike", "q": "Do you repair e-bikes?", "a": "We repair the mechanical parts of e-bikes, like brakes, tires and gears. We don't repair batteries, motors or electronics.", "tags": ["e-bike", "ebike", "electric", "battery", "motor"]},
+    {"id": "parts", "q": "Do you sell parts?", "a": "We stock tires, inner tubes, chains, brake pads and cables. We can order other parts, which takes 3 to 7 days.", "tags": ["parts", "sell", "buy", "stock", "order", "pads", "cable"]},
+    {"id": "own_parts", "q": "Can I bring my own parts?", "a": "Yes. We charge labor only, but parts you bring don't get our warranty.", "tags": ["own", "bring", "my parts", "supply"]},
+    {"id": "pickup", "q": "Do you offer pickup and delivery?", "a": "Yes, within Toledo City for ₱100 each way. Outside Toledo, message us to arrange it.", "tags": ["pickup", "pick up", "delivery", "deliver", "fetch"]},
+    {"id": "discount", "q": "Do you have discounts?", "a": "We give 10% off labor when 3 or more bikes are booked together. We don't have any other discounts or promo codes.", "tags": ["discount", "promo", "sale", "cheaper", "student", "off", "code"]},
+    {"id": "storage", "q": "What if I can't pick up my bike right away?", "a": "We keep finished bikes free for 7 days. After that, storage is ₱20 per day.", "tags": ["storage", "keep", "late", "pick up", "leave"]},
+    {"id": "kids", "q": "Do you fix kids' bikes?", "a": "Yes, we fix kids' bikes at the same prices.", "tags": ["kids", "child", "children", "small"]},
+    {"id": "inspection", "q": "Do you check the bike before charging?", "a": "Yes. We do a free 10-minute inspection and give you a quote before any work starts.", "tags": ["inspection", "check", "quote", "estimate", "free", "look"]},
+    {"id": "rental", "q": "Do you rent bikes?", "a": "No, we don't rent bikes. We only do repairs and sell parts.", "tags": ["rent", "rental", "borrow", "hire"]},
+    {"id": "bike_types", "q": "What kinds of bikes do you fix?", "a": "We fix mountain bikes, road bikes, BMX, folding bikes, city bikes and kids' bikes.", "tags": ["types", "kind", "mountain", "road", "bmx", "folding", "mtb"]}
+  ]
+}

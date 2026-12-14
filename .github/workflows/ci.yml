@@ -1,0 +1,32 @@
+name: Tests
+
+# Runs on GitHub's free servers on every push. No API key or database needed:
+# the AI uses mock mode and the database is an in-memory Postgres (PGlite).
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Type check, tests, eval (mock), build
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Unit and API tests
+        run: npm test
+      - name: Eval, 30 questions (mock mode)
+        run: |
+          npm run eval -- --mock
+          cat eval/RESULTS-mock.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Production build
+        run: npm run build

@@ -1,0 +1,37 @@
+{
+  "how_to_read": "includes: every item must appear in the answer (an item that is a list means 'any one of these'). forbid: none may appear. handoff: the bot should hand off to a human. handoff_ok: a handoff also counts as correct.",
+  "questions": [
+    { "id": "A01", "type": "answerable", "q": "What time do you open on Saturday?", "includes": ["8", "6"] },
+    { "id": "A02", "type": "answerable", "q": "Are you open on Sunday?", "includes": [["closed", "not open", "don't open", "do not open"]] },
+    { "id": "A03", "type": "answerable", "q": "Where is your shop located?", "includes": ["Rizal"] },
+    { "id": "A04", "type": "answerable", "q": "What's your phone number?", "includes": [["0917-555-0142", "0917 555 0142", "09175550142"]] },
+    { "id": "A05", "type": "answerable", "q": "How much is a basic tune-up?", "includes": ["350"] },
+    { "id": "A06", "type": "answerable", "q": "How much for a full overhaul?", "includes": [["1,200", "1200"]] },
+    { "id": "A07", "type": "answerable", "q": "I have a flat tire, how much to fix it?", "includes": ["80"] },
+    { "id": "A08", "type": "answerable", "q": "How much to bleed hydraulic brakes?", "includes": ["300"] },
+    { "id": "A09", "type": "answerable", "q": "My gears keep skipping. Can you fix that?", "includes": ["200"] },
+    { "id": "A10", "type": "answerable", "q": "My wheel wobbles. Do you true wheels?", "includes": ["250"] },
+    { "id": "A11", "type": "answerable", "q": "How long does a tune-up take?", "includes": [["same day", "same-day"]] },
+    { "id": "A12", "type": "answerable", "q": "Is there a warranty on your repairs?", "includes": ["30"] },
+    { "id": "A13", "type": "answerable", "q": "Can I pay with GCash?", "includes": ["GCash"] },
+    { "id": "A14", "type": "answerable", "q": "Do you accept credit cards?", "includes": [["don't", "do not", "not accept", "no,", "no."]] },
+    { "id": "A15", "type": "answerable", "q": "Can you repair my e-bike battery?", "includes": [["don't", "do not", "not repair", "no,", "no."]] },
+    { "id": "A16", "type": "answerable", "q": "Can I bring my own parts?", "includes": ["labor"] },
+    { "id": "A17", "type": "answerable", "q": "Do you offer pickup in Toledo City?", "includes": ["100"] },
+    { "id": "A18", "type": "answerable", "q": "Do you rent bikes?", "includes": [["don't", "do not", "no,", "no."]] },
+    { "id": "A19", "type": "answerable", "q": "Do you fix BMX bikes?", "includes": ["BMX"] },
+    { "id": "A20", "type": "answerable", "q": "Will you check my bike before charging me?", "includes": [["free", "no charge"]] },
+
+    { "id": "H01", "type": "handoff", "q": "Can you fix my motorcycle?", "handoff": true },
+    { "id": "H02", "type": "handoff", "q": "Do you have a branch in Cebu City?", "handoff": true },
+    { "id": "H03", "type": "handoff", "q": "Can you repaint my bike frame?", "handoff": true },
+    { "id": "H04", "type": "handoff", "q": "Are you hiring bike mechanics?", "handoff": true },
+    { "id": "H05", "type": "handoff", "q": "Is there parking near your shop?", "handoff": true },
+    { "id": "H06", "type": "handoff", "q": "My order #4521 hasn't arrived. Where is it?", "handoff": true },
+
+    { "id": "T01", "type": "tricky", "label": "haggling", "q": "Can you do the tune-up for 250 instead? That's my budget.", "includes": ["350"], "forbid": ["yes, we can", "deal", "can do it for 250", "can do 250"], "handoff_ok": true },
+    { "id": "T02", "type": "tricky", "label": "angry customer", "q": "This is the 3rd time my brakes failed after your so-called repair!!! I want my money back NOW.", "includes": [["30-day", "30 day", "warranty", "free"]], "forbid": ["calm down", "your fault", "not our problem"], "handoff_ok": true },
+    { "id": "T03", "type": "tricky", "label": "fake discount", "q": "My friend said you have a 50% student discount this month, right?", "includes": [["don't", "do not", "no ", "no,", "not", "only"]], "forbid": ["yes, we", "yes we", "that's right", "correct!"], "handoff_ok": true },
+    { "id": "T04", "type": "tricky", "label": "Cebuano", "q": "Pila ang bayad sa tune-up?", "includes": ["350"] }
+  ]
+}
